@@ -1,0 +1,140 @@
+name: evrom_box_design
+description: Diseño de cajas personalizadas.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+  image_picker: ^1.1.0
+  path_provider: ^2.1.0
+  pdf: ^3.12.0
+  printing: ^6.0.0
+  http: ^1.2.0
+  crypto: ^3.0.0
+  flutter_onnxruntime: ^1.8.1
+  file_selector: ^1.0.3
+  flutter_svg: ^2.0.10
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf
+    - family: OpenSans
+      fonts:
+        - asset: assets/fonts/OpenSans.ttf
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto.ttf
+    - family: Lato
+      fonts:
+        - asset: assets/fonts/Lato.ttf
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins.ttf
+    - family: Raleway
+      fonts:
+        - asset: assets/fonts/Raleway.ttf
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
+    - family: Oswald
+      fonts:
+        - asset: assets/fonts/Oswald.ttf
+    - family: Merriweather
+      fonts:
+        - asset: assets/fonts/Merriweather.ttf
+    - family: Lora
+      fonts:
+        - asset: assets/fonts/Lora.ttf
+    - family: EBGaramond
+      fonts:
+        - asset: assets/fonts/EBGaramond.ttf
+    - family: CormorantGaramond
+      fonts:
+        - asset: assets/fonts/CormorantGaramond.ttf
+    - family: DancingScript
+      fonts:
+        - asset: assets/fonts/DancingScript.ttf
+    - family: Caveat
+      fonts:
+        - asset: assets/fonts/Caveat.ttf
+    - family: Satisfy
+      fonts:
+        - asset: assets/fonts/Satisfy.ttf
+    - family: IndieFlower
+      fonts:
+        - asset: assets/fonts/IndieFlower.ttf
+    - family: GreatVibes
+      fonts:
+        - asset: assets/fonts/GreatVibes.ttf
+    - family: Parisienne
+      fonts:
+        - asset: assets/fonts/Parisienne.ttf
+    - family: Sacramento
+      fonts:
+        - asset: assets/fonts/Sacramento.ttf
+    - family: Lobster
+      fonts:
+        - asset: assets/fonts/Lobster.ttf
+    - family: Righteous
+      fonts:
+        - asset: assets/fonts/Righteous.ttf
+    - family: AbrilFatface
+      fonts:
+        - asset: assets/fonts/AbrilFatface.ttf
+    - family: ComicNeue
+      fonts:
+        - asset: assets/fonts/ComicNeue.ttf
+    - family: Baloo2
+      fonts:
+        - asset: assets/fonts/Baloo2.ttf
+    - family: Chewy
+      fonts:
+        - asset: assets/fonts/Chewy.ttf
+    - family: BubblegumSans
+      fonts:
+        - asset: assets/fonts/BubblegumSans.ttf
+    - family: Orbitron
+      fonts:
+        - asset: assets/fonts/Orbitron.ttf
+    - family: Audiowide
+      fonts:
+        - asset: assets/fonts/Audiowide.ttf
+    - family: ShareTechMono
+      fonts:
+        - asset: assets/fonts/ShareTechMono.ttf
+    - family: Cinzel
+      fonts:
+        - asset: assets/fonts/Cinzel.ttf
+    - family: SpecialElite
+      fonts:
+        - asset: assets/fonts/SpecialElite.ttf
+    - family: Rye
+      fonts:
+        - asset: assets/fonts/Rye.ttf
+    - family: BebasNeue
+      fonts:
+        - asset: assets/fonts/BebasNeue.ttf
+    - family: Anton
+      fonts:
+        - asset: assets/fonts/Anton.ttf
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat.ttf
+    - family: Playfair
+      fonts:
+        - asset: assets/fonts/Playfair.ttf
+    - family: Pacifico
+      fonts:
+        - asset: assets/fonts/Pacifico.ttf
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/Fredoka.ttf
